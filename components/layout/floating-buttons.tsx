@@ -6,11 +6,11 @@ import { siteConfig } from "@/lib/site-config"
 import { cn } from "@/lib/utils"
 
 export function FloatingButtons() {
-  const [isVisible, setIsVisible] = useState(false)
+  const [showScrollTop, setShowScrollTop] = useState(false)
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsVisible(window.scrollY > 300)
+      setShowScrollTop(window.scrollY > 300)
     }
     window.addEventListener("scroll", handleScroll)
     return () => window.removeEventListener("scroll", handleScroll)
@@ -23,22 +23,20 @@ export function FloatingButtons() {
   return (
     <>
       {/* Desktop Floating Buttons */}
-      <div 
-        className={cn(
-          "fixed bottom-8 right-6 z-40 hidden lg:flex flex-col items-end gap-3 transition-all duration-500",
-          isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"
-        )}
-      >
-        {/* Scroll to Top Button */}
+      <div className="fixed bottom-8 right-6 z-40 hidden lg:flex flex-col items-end gap-3">
+        {/* Scroll to Top Button - Only visible after scroll */}
         <button
           onClick={scrollToTop}
-          className="flex items-center justify-center w-12 h-12 rounded-full bg-secondary text-secondary-foreground shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-0.5 border border-white/10"
+          className={cn(
+            "flex items-center justify-center w-12 h-12 rounded-full bg-secondary text-secondary-foreground shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-0.5 border border-white/10",
+            showScrollTop ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"
+          )}
           aria-label="Yukarı çık"
         >
           <ChevronUp className="h-5 w-5" />
         </button>
 
-        {/* WhatsApp Button */}
+        {/* WhatsApp Button - Always visible */}
         <a
           href={`https://wa.me/${siteConfig.whatsapp}?text=Merhaba, taksi hizmeti almak istiyorum.`}
           target="_blank"
@@ -51,7 +49,7 @@ export function FloatingButtons() {
           </svg>
         </a>
 
-        {/* Phone Button */}
+        {/* Phone Button - Always visible */}
         <a
           href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}
           className="flex items-center justify-center w-12 h-12 rounded-full bg-gradient-to-br from-primary to-accent text-primary-foreground shadow-xl shadow-primary/20 hover:shadow-2xl hover:shadow-primary/30 transition-all duration-300 hover:-translate-y-0.5"
@@ -62,22 +60,20 @@ export function FloatingButtons() {
       </div>
 
       {/* Mobile Floating Buttons */}
-      <div 
-        className={cn(
-          "fixed bottom-6 right-4 z-40 lg:hidden flex flex-col items-end gap-3 transition-all duration-500",
-          isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"
-        )}
-      >
-        {/* Scroll to Top Button */}
+      <div className="fixed bottom-6 right-4 z-40 lg:hidden flex flex-col items-end gap-3">
+        {/* Scroll to Top Button - Only visible after scroll */}
         <button
           onClick={scrollToTop}
-          className="flex items-center justify-center w-11 h-11 rounded-full bg-secondary text-secondary-foreground shadow-xl hover:shadow-2xl transition-all duration-300 border border-white/10"
+          className={cn(
+            "flex items-center justify-center w-11 h-11 rounded-full bg-secondary text-secondary-foreground shadow-xl hover:shadow-2xl transition-all duration-300 border border-white/10",
+            showScrollTop ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"
+          )}
           aria-label="Yukarı çık"
         >
           <ChevronUp className="h-5 w-5" />
         </button>
 
-        {/* WhatsApp Button */}
+        {/* WhatsApp Button - Always visible */}
         <a
           href={`https://wa.me/${siteConfig.whatsapp}?text=Merhaba, taksi hizmeti almak istiyorum.`}
           target="_blank"
@@ -90,7 +86,7 @@ export function FloatingButtons() {
           </svg>
         </a>
 
-        {/* Phone Button */}
+        {/* Phone Button - Always visible */}
         <a
           href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}
           className="flex items-center justify-center w-11 h-11 rounded-full bg-gradient-to-br from-primary to-accent text-primary-foreground shadow-xl shadow-primary/20"

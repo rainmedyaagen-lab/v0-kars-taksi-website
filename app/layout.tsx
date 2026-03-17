@@ -6,6 +6,7 @@ import { Footer } from '@/components/layout/footer'
 import { MobileNav } from '@/components/layout/mobile-nav'
 import { FloatingButtons } from '@/components/layout/floating-buttons'
 import { PromoPopup } from '@/components/layout/promo-popup'
+import { Preloader } from '@/components/layout/preloader'
 import './globals.css'
 
 const inter = Inter({ 
@@ -49,6 +50,7 @@ export default function RootLayout({
   return (
     <html lang="tr">
       <body className={`${inter.variable} font-sans antialiased`}>
+        <Preloader />
         <Header />
         <main className="min-h-screen pb-20 lg:pb-0">
           {children}
