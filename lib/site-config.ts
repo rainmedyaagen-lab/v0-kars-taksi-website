@@ -3,12 +3,11 @@ export const siteConfig = {
   description: "Kars'ın güvenilir taksi ve transfer hizmeti. Havalimanı transferi, Ani Harabeleri, Çıldır Gölü ve Sarıkamış ulaşımı.",
   phone: "+90 545 795 21 83",
   whatsapp: "905457952183",
-  email: "info@karstaksi.com.tr",
+  email: "info@karstaksi.tr",
   address: "Yusufpaşa Mahallesi, Faikbey Caddesi No:18, Merkez/Kars",
   workingHours: "7/24 Hizmetinizdeyiz",
   social: {
-    instagram: "https://instagram.com/karstaksi36",
-    facebook: "https://facebook.com/karstaksi36",
+    whatsapp: "https://wa.me/905457952183?text=Merhaba, sitenizden ulaşım sağlıyorum.",
   },
   coordinates: {
     lat: 40.6013,
