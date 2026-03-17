@@ -200,7 +200,7 @@ export function Footer() {
         <div className="container mx-auto px-4 py-5">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-xs text-secondary-foreground/50">
-              © {new Date().getFullYear()} Kars Taksi. Tüm hakları saklıdır.
+              © {new Date().getFullYear()} Kars Taksi. Rain Media Agency Tarafından Yapılmıştır. Tüm Hakları Saklıdır.
             </p>
             <div className="flex items-center gap-5">
               <Link href="/gizlilik-politikasi" className="text-xs text-secondary-foreground/50 hover:text-primary transition-colors">
