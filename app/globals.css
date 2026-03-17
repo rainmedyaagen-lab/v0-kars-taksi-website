@@ -84,14 +84,19 @@
 @layer base {
   * {
     @apply border-border outline-ring/50;
-    cursor: url('/images/kars-taksi-cursor.png') 16 16, auto;
   }
   body {
     @apply bg-background text-foreground;
+    cursor: url('/images/taxi-cursor.png') 16 16, auto;
   }
   a, button, [role="button"], input[type="submit"], input[type="button"] {
-    cursor: url('/images/kars-taksi-cursor.png') 16 16, pointer;
+    cursor: url('/images/taxi-cursor.png') 16 16, pointer !important;
   }
+}
+
+/* Custom cursor for entire page */
+html {
+  cursor: url('/images/taxi-cursor.png') 16 16, auto;
 }
 
 /* Premium scroll behavior */

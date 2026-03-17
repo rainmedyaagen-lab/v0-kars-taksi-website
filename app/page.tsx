@@ -27,11 +27,11 @@ export default function HomePage() {
   return (
     <>
       {/* Hero Section - Premium & Conversion Focused */}
-      <section className="relative bg-secondary overflow-hidden">
+      <section className="relative bg-secondary overflow-hidden lg:min-h-screen lg:flex lg:items-center">
         {/* Subtle gradient background */}
         <div className="absolute inset-0 bg-gradient-to-br from-secondary via-secondary to-secondary/95" />
         
-        <div className="container mx-auto px-4 py-12 lg:py-20 relative">
+        <div className="container mx-auto px-4 py-12 lg:py-0 relative w-full">
           <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
             {/* Left Content */}
             <div className="relative z-10">
@@ -52,7 +52,7 @@ export default function HomePage() {
               
               {/* Primary CTA Group */}
               <div className="flex flex-col sm:flex-row gap-3 mb-8">
-                <Button asChild size="lg" className="h-14 px-8 text-base font-bold shadow-lg shadow-primary/30 hover:shadow-xl hover:shadow-primary/40 transition-all rounded-xl">
+                <Button asChild size="lg" className="h-14 px-8 text-base font-bold shadow-lg shadow-primary/30 hover:shadow-xl hover:shadow-primary/40 transition-all rounded-xl text-white [&_svg]:text-white">
                   <a href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}>
                     <Phone className="h-5 w-5 mr-2.5" />
                     Hemen Ara: {siteConfig.phone}
