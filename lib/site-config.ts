@@ -1,8 +1,8 @@
 export const siteConfig = {
   name: "Kars Taksi",
   description: "Kars'ın güvenilir taksi ve transfer hizmeti. Havalimanı transferi, Ani Harabeleri, Çıldır Gölü ve Sarıkamış ulaşımı.",
-  phone: "+90 474 212 3636",
-  whatsapp: "904742123636",
+  phone: "+90 545 795 21 83",
+  whatsapp: "905457952183",
   email: "info@karstaksi.com.tr",
   address: "Yusufpaşa Mahallesi, Faikbey Caddesi No:18, Merkez/Kars",
   workingHours: "7/24 Hizmetinizdeyiz",
@@ -223,7 +223,7 @@ export const blogPosts = [
 export const faqs = [
   {
     question: "Kars Taksi'yi nasıl arayabilirim?",
-    answer: "Bizi 7/24 telefonla arayabilir veya WhatsApp üzerinden mesaj gönderebilirsiniz. Telefon numaramız: +90 474 212 3636. WhatsApp'tan yazarsanız genellikle 2 dakika içinde cevap alırsınız.",
+    answer: "Bizi 7/24 telefonla arayabilir veya WhatsApp üzerinden mesaj gönderebilirsiniz. Telefon numaramız: +90 545 795 21 83. WhatsApp'tan yazarsanız genellikle 2 dakika içinde cevap alırsınız.",
   },
   {
     question: "Havalimanı transferi için önceden rezervasyon gerekli mi?",

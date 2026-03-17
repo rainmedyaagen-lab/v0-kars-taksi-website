@@ -38,10 +38,13 @@ export function Header() {
       className={cn(
         "sticky top-0 z-50 transition-all duration-300",
         scrolled 
-          ? "bg-background/98 backdrop-blur-lg shadow-sm border-b border-border/50" 
-          : "bg-background border-b border-transparent"
+          ? "bg-secondary/[0.97] backdrop-blur-xl shadow-lg border-b border-white/[0.08]" 
+          : "bg-secondary/95 backdrop-blur-sm border-b border-white/[0.05]"
       )}
     >
+      {/* Subtle top gradient line for premium feel */}
+      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent" />
+      
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
@@ -52,8 +55,8 @@ export function Header() {
               </svg>
             </div>
             <div className="flex flex-col">
-              <span className="text-base font-bold text-foreground leading-none tracking-tight">Kars Taksi</span>
-              <span className="text-[10px] text-muted-foreground font-medium tracking-wide uppercase mt-0.5">7/24 Transfer</span>
+              <span className="text-base font-bold text-white leading-none tracking-tight">Kars Taksi</span>
+              <span className="text-[10px] text-white/60 font-medium tracking-wide uppercase mt-0.5">7/24 Transfer</span>
             </div>
           </Link>
 
@@ -69,27 +72,27 @@ export function Header() {
                 <Link
                   href={item.href}
                   className={cn(
-                    "flex items-center gap-1 px-3 py-2 text-[13px] font-medium text-foreground/75 hover:text-foreground transition-colors"
+                    "flex items-center gap-1 px-3 py-2 text-[13px] font-medium text-white/75 hover:text-white transition-colors"
                   )}
                 >
                   {item.label}
                   {item.children && <ChevronDown className="h-3.5 w-3.5 opacity-60" />}
                 </Link>
                 {item.children && openDropdown === item.label && (
-                  <div className="absolute top-full left-0 w-56 bg-card border border-border/60 rounded-lg shadow-xl py-1.5 mt-0.5 animate-in fade-in slide-in-from-top-2 duration-200">
+                  <div className="absolute top-full left-0 w-56 bg-secondary border border-white/10 rounded-lg shadow-2xl py-1.5 mt-0.5 animate-in fade-in slide-in-from-top-2 duration-200">
                     {item.children.map((child) => (
                       <Link
                         key={child.href}
                         href={child.href}
-                        className="block px-3.5 py-2 text-[13px] text-foreground/75 hover:text-foreground hover:bg-muted/60 transition-colors"
+                        className="block px-3.5 py-2 text-[13px] text-white/75 hover:text-white hover:bg-white/5 transition-colors"
                       >
                         {child.label}
                       </Link>
                     ))}
-                    <div className="border-t border-border/50 mt-1.5 pt-1.5">
+                    <div className="border-t border-white/10 mt-1.5 pt-1.5">
                       <Link
                         href="/hizmetlerimiz"
-                        className="block px-3.5 py-2 text-[13px] font-medium text-primary hover:bg-muted/60 transition-colors"
+                        className="block px-3.5 py-2 text-[13px] font-medium text-primary hover:bg-white/5 transition-colors"
                       >
                         Tüm Hizmetler →
                       </Link>
@@ -102,13 +105,13 @@ export function Header() {
 
           {/* Desktop CTA */}
           <div className="hidden lg:flex items-center gap-2">
-            <Button asChild variant="ghost" size="sm" className="h-8 px-3 text-[13px] font-medium">
+            <Button asChild variant="ghost" size="sm" className="h-8 px-3 text-[13px] font-medium text-white/80 hover:text-white hover:bg-white/10">
               <a href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}>
                 <Phone className="h-3.5 w-3.5 mr-1.5" />
                 {siteConfig.phone}
               </a>
             </Button>
-            <Button asChild size="sm" className="h-8 px-4 text-[13px] font-semibold bg-[#25D366] hover:bg-[#1da851] text-white shadow-sm">
+            <Button asChild size="sm" className="h-8 px-4 text-[13px] font-semibold bg-white hover:bg-gray-100 text-[#25D366] shadow-sm border-0">
               <a
                 href={`https://wa.me/${siteConfig.whatsapp}?text=Merhaba, taksi hizmeti almak istiyorum.`}
                 target="_blank"
@@ -124,39 +127,39 @@ export function Header() {
 
           {/* Mobile Menu Button */}
           <button
-            className="lg:hidden flex items-center justify-center w-9 h-9 rounded-lg hover:bg-muted transition-colors"
+            className="lg:hidden flex items-center justify-center w-9 h-9 rounded-lg hover:bg-white/10 transition-colors"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Menüyü aç"
           >
-            {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+            {mobileMenuOpen ? <X className="h-5 w-5 text-white" /> : <Menu className="h-5 w-5 text-white" />}
           </button>
         </div>
       </div>
 
       {/* Mobile Menu */}
       {mobileMenuOpen && (
-        <div className="lg:hidden border-t border-border/50 bg-background animate-in slide-in-from-top-2 duration-200">
+        <div className="lg:hidden border-t border-white/10 bg-secondary animate-in slide-in-from-top-2 duration-200">
           <nav className="container mx-auto px-4 py-3">
             <div className="flex flex-col">
               {navItems.map((item) => (
                 <Link
                   key={item.label}
                   href={item.href}
-                  className="py-2.5 text-[15px] font-medium text-foreground/85 hover:text-foreground transition-colors"
+                  className="py-2.5 text-[15px] font-medium text-white/85 hover:text-white transition-colors"
                   onClick={() => setMobileMenuOpen(false)}
                 >
                   {item.label}
                 </Link>
               ))}
             </div>
-            <div className="flex flex-col gap-2 mt-4 pt-4 border-t border-border/50">
+            <div className="flex flex-col gap-2 mt-4 pt-4 border-t border-white/10">
               <Button asChild className="w-full h-11 text-[15px] font-semibold">
                 <a href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}>
                   <Phone className="h-4 w-4 mr-2" />
                   Hemen Ara
                 </a>
               </Button>
-              <Button asChild className="w-full h-11 text-[15px] font-semibold bg-[#25D366] hover:bg-[#1da851] text-white">
+              <Button asChild className="w-full h-11 text-[15px] font-semibold bg-white hover:bg-gray-100 text-[#25D366] border-0">
                 <a
                   href={`https://wa.me/${siteConfig.whatsapp}?text=Merhaba, taksi hizmeti almak istiyorum.`}
                   target="_blank"

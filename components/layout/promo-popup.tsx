@@ -91,9 +91,8 @@ export function PromoPopup() {
             </Button>
             <Button 
               asChild 
-              variant="outline" 
               size="lg" 
-              className="w-full h-12 text-base font-semibold border-[#25D366]/30 text-[#25D366] hover:bg-[#25D366] hover:text-white hover:border-[#25D366]"
+              className="w-full h-12 text-base font-semibold bg-white hover:bg-gray-50 text-[#25D366] border border-gray-200 shadow-sm"
             >
               <a
                 href={`https://wa.me/${siteConfig.whatsapp}?text=Merhaba, taksi rezervasyonu yapmak istiyorum.`}
