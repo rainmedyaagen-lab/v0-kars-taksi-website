@@ -83,7 +83,12 @@ export function Preloader() {
       {/* Loading text */}
       <div className="mt-8 text-center">
         <h2 className="text-2xl font-bold text-primary mb-2">Kars Taksi</h2>
-        <p className="text-muted-foreground animate-pulse">Yükleniyor...</p>
+        <p className="text-white animate-pulse">Yükleniyor...</p>
+      </div>
+
+      {/* Rain Media Sunar - Bottom */}
+      <div className="absolute bottom-8 text-center">
+        <p className="text-white text-sm font-medium">Rain Media Sunar</p>
       </div>
 
       <style jsx>{`

@@ -23,6 +23,7 @@ export const services = [
     shortDescription: "Harakani Havalimanı'ndan şehre güvenli transfer",
     description: "Kars Harakani Havalimanı'ndan şehir merkezine veya istediğiniz herhangi bir noktaya konforlu transfer hizmeti. Uçuşunuzu takip eder, sizi tabelayla karşılarız.",
     icon: "plane",
+    image: "/images/kars-havalimani-taksi.jpg",
     features: ["Uçuş Takibi", "Karşılama Hizmeti", "Bagaj Yardımı", "Sabit Fiyat"],
   },
   {
@@ -31,6 +32,7 @@ export const services = [
     shortDescription: "UNESCO Dünya Mirası Ani'ye konforlu transfer",
     description: "Tarihi Ani Harabeleri'ne gidiş-dönüş transfer hizmeti. Sürücülerimiz bölgeyi tanır, bekleme süresi dahildir.",
     icon: "building",
+    image: "/images/ani-harabeleri-ulasim.jpg",
     features: ["Bekleme Dahil", "Bilgilendirmeli Tur", "Fotoğraf Molaları", "Gidiş-Dönüş"],
   },
   {
@@ -39,6 +41,7 @@ export const services = [
     shortDescription: "Çıldır Gölü'ne transfer ve günübirlik tur",
     description: "Türkiye'nin en büyük ikinci gölü Çıldır'a konforlu ulaşım. Kışın atlı kızak turu, yazın tekne gezisi için ideal transfer.",
     icon: "mountain",
+    image: "/images/cildir-golu-ulasim.jpg",
     features: ["Kış Koşullarına Uygun", "Esnek Program", "Bekleme Dahil", "Yerel Bilgi"],
   },
   {
@@ -47,6 +50,7 @@ export const services = [
     shortDescription: "Cıbıltepe Kayak Merkezi'ne güvenli transfer",
     description: "Sarıkamış Cıbıltepe Kayak Merkezi'ne ekipmanlarınızla birlikte rahat ve güvenli transfer. Kış lastikli araçlarla hizmet.",
     icon: "snowflake",
+    image: "/images/sarikamis-kayak-merkezi-transfer.jpg",
     features: ["Ekipman Taşıma", "Kış Lastikleri", "Grup Transferi", "Dönüş Garantisi"],
   },
   {
@@ -55,6 +59,7 @@ export const services = [
     shortDescription: "Otobüs terminalinden ekonomik taksi",
     description: "Kars Şehirlerarası Otobüs Terminali'nden şehir merkezine veya istediğiniz adrese güvenli taksi hizmeti.",
     icon: "building",
+    image: "/images/kars-otogar-taksi.jpg",
     features: ["Terminal Karşılama", "Ekonomik Fiyat", "Bagaj Desteği", "Hızlı Ulaşım"],
   },
   {
@@ -63,6 +68,7 @@ export const services = [
     shortDescription: "Kars içinde her noktaya taksi",
     description: "Kars şehir içinde istediğiniz noktadan istediğiniz noktaya güvenli, hızlı ve ekonomik taksi hizmeti.",
     icon: "building",
+    image: "/images/sehir-ici-taksi.jpg",
     features: ["Her Noktaya Ulaşım", "Taksimetre", "Güvenli Sürüş", "Temiz Araçlar"],
   },
   {
@@ -71,6 +77,7 @@ export const services = [
     shortDescription: "Kars genelinde güvenilir taksi hizmeti",
     description: "Kars'ın her noktasına hızlı, güvenli ve konforlu ulaşım. Deneyimli sürücülerimiz ve bakımlı araçlarımızla 7/24 hizmetinizdeyiz.",
     icon: "building",
+    image: "/images/kars-taksi-hizmeti.jpg",
     features: ["7/24 Hizmet", "Profesyonel Sürücüler", "Temiz Araçlar", "Uygun Fiyat"],
   },
   {
@@ -79,6 +86,7 @@ export const services = [
     shortDescription: "Kars şehir merkezinde hızlı taksi",
     description: "Kars merkezdeki tüm lokasyonlara dakikalar içinde ulaşım. Alışveriş merkezleri, hastaneler, okullar ve iş yerlerine güvenli transfer.",
     icon: "building",
+    image: "/images/kars-merkez-taksi.jpg",
     features: ["Hızlı Ulaşım", "Merkezi Konumlar", "Sabit Fiyat", "Anında Taksi"],
   },
   {
@@ -87,6 +95,7 @@ export const services = [
     shortDescription: "Gece gündüz kesintisiz taksi hizmeti",
     description: "Gece yarısı olsun, sabahın erken saatleri olsun fark etmez. Kars'ta 7/24 kesintisiz taksi hizmeti ile her an yanınızdayız.",
     icon: "building",
+    image: "/images/kars-7-24-taksi.jpg",
     features: ["Gece Hizmeti", "Kesintisiz Ulaşım", "Acil Durumlar", "Hızlı Yanıt"],
   },
   {
@@ -95,6 +104,7 @@ export const services = [
     shortDescription: "VIP havalimanı transfer hizmeti",
     description: "Kars Havalimanı'na veya havalimanından VIP araçlarla premium transfer deneyimi. Konfor ve güvenliği bir arada yaşayın.",
     icon: "plane",
+    image: "/images/kars-havalimani-vip-transfer.jpg",
     features: ["VIP Araçlar", "Özel Karşılama", "Konforlu Yolculuk", "Zamanında Varış"],
   },
   {
@@ -103,6 +113,7 @@ export const services = [
     shortDescription: "Sarıkamış ilçesine güvenli transfer",
     description: "Tarihi ve doğal güzellikleriyle ünlü Sarıkamış'a güvenli ve konforlu ulaşım hizmeti sunuyoruz.",
     icon: "mountain",
+    image: "/images/sarikamis-ulasim.jpg",
     features: ["Kış Koşullarına Uygun", "Deneyimli Sürücüler", "Güvenli Yolculuk", "Esnek Saatler"],
   },
   {
@@ -111,6 +122,7 @@ export const services = [
     shortDescription: "Erzurum, Ardahan, Iğdır transferi",
     description: "Kars'tan Erzurum, Ardahan, Iğdır ve diğer komşu illere konforlu ve güvenli şehirlerarası transfer hizmeti.",
     icon: "building",
+    image: "/images/sehirler-arasi-transfer.jpg",
     features: ["Uzun Yol Konforu", "Deneyimli Sürücüler", "Sabit Fiyat", "Kapıdan Kapıya"],
   },
   {
@@ -119,6 +131,7 @@ export const services = [
     shortDescription: "Otellere ve otellerden transfer",
     description: "Kars'taki tüm otellere ve otellerden havalimanı, otogar veya turistik noktalara profesyonel transfer hizmeti.",
     icon: "building",
+    image: "/images/otel-transferi.jpg",
     features: ["Otel Anlaşmaları", "Bagaj Hizmeti", "Zamanında Varış", "7/24 Hizmet"],
   },
   {
@@ -127,6 +140,7 @@ export const services = [
     shortDescription: "Kars'ın turistik noktalarına tur",
     description: "Ani, Çıldır, Sarıkamış ve Kars'ın tüm turistik noktalarına günlük tur ve transfer hizmeti. Bölgeyi tanıyan sürücülerle keşfedin.",
     icon: "building",
+    image: "/images/turistik-gezi-ulasimi.jpg",
     features: ["Tur Programları", "Yerel Rehberlik", "Fotoğraf Noktaları", "Esnek Planlama"],
   },
   {
@@ -135,6 +149,7 @@ export const services = [
     shortDescription: "Şirketler için özel transfer çözümleri",
     description: "Kurumsal müşterilerimize özel fiyatlandırma, faturalı hizmet ve profesyonel transfer çözümleri sunuyoruz.",
     icon: "building",
+    image: "/images/kurumsal-transfer-hizmeti.jpg",
     features: ["Kurumsal Fatura", "Özel Fiyat", "Rezervasyon Sistemi", "Aylık Anlaşma"],
   },
   {
@@ -143,6 +158,7 @@ export const services = [
     shortDescription: "VIP özel şoför hizmeti",
     description: "Özel günleriniz, iş toplantılarınız veya şehir turlarınız için profesyonel şoförlü araç kiralama hizmeti.",
     icon: "building",
+    image: "/images/ozel-soforlu-ulasim.jpg",
     features: ["VIP Hizmet", "Profesyonel Şoför", "Lüks Araçlar", "Saatlik Kiralama"],
   },
 ]

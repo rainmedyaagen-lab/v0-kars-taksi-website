@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { Phone, ChevronRight, Plane, Mountain, Waves, Building, MapPin, Clock, Car, Briefcase, Users, Snowflake, Camera, Route, Hotel } from "lucide-react"
+import Image from "next/image"
+import { Phone, ChevronRight, Plane, Car, Briefcase, Camera } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { PageBreadcrumb } from "@/components/ui/page-breadcrumb"
@@ -9,25 +10,6 @@ import { siteConfig, services } from "@/lib/site-config"
 export const metadata: Metadata = {
   title: "Hizmetlerimiz",
   description: "Kars Taksi hizmetleri: Havalimanı transferi, şehir içi taksi, Ani Harabeleri, Çıldır Gölü, Sarıkamış ulaşımı, VIP transfer ve daha fazlası.",
-}
-
-const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
-  car: Car,
-  building: Building,
-  clock: Clock,
-  plane: Plane,
-  "plane-takeoff": Plane,
-  bus: Car,
-  landmark: Building,
-  waves: Waves,
-  mountain: Mountain,
-  snowflake: Snowflake,
-  "map-pin": MapPin,
-  route: Route,
-  hotel: Hotel,
-  camera: Camera,
-  briefcase: Briefcase,
-  "user-check": Users,
 }
 
 export default function ServicesPage() {
@@ -65,23 +47,30 @@ export default function ServicesPage() {
               {services.filter(s => 
                 s.slug.includes("havalimani") || s.slug.includes("otogar")
               ).map((service) => {
-                const Icon = iconMap[service.icon] || MapPin
                 return (
                   <Link key={service.slug} href={`/hizmetlerimiz/${service.slug}`}>
-                    <Card className="h-full hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border-border/50 group">
-                      <CardContent className="p-6">
-                        <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary transition-colors">
-                          <Icon className="h-6 w-6 text-primary group-hover:text-primary-foreground transition-colors" />
+                    <Card className="h-full hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border-border/50 group overflow-hidden">
+                      <CardContent className="p-0">
+                        <div className="relative h-48 overflow-hidden">
+                          <Image
+                            src={service.image || "/images/kars-taksi-hizmeti.jpg"}
+                            alt={service.title}
+                            fill
+                            className="object-cover group-hover:scale-105 transition-transform duration-300"
+                          />
+                          <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                         </div>
-                        <h3 className="text-lg font-semibold text-foreground mb-2 group-hover:text-primary transition-colors">
-                          {service.title}
-                        </h3>
-                        <p className="text-sm text-muted-foreground mb-4">
-                          {service.shortDescription}
-                        </p>
-                        <span className="inline-flex items-center text-sm font-medium text-primary">
-                          Detaylı Bilgi <ChevronRight className="h-4 w-4 ml-1" />
-                        </span>
+                        <div className="p-6">
+                          <h3 className="text-lg font-semibold text-foreground mb-2 group-hover:text-primary transition-colors">
+                            {service.title}
+                          </h3>
+                          <p className="text-sm text-muted-foreground mb-4">
+                            {service.shortDescription}
+                          </p>
+                          <span className="inline-flex items-center text-sm font-medium text-primary">
+                            Detaylı Bilgi <ChevronRight className="h-4 w-4 ml-1" />
+                          </span>
+                        </div>
                       </CardContent>
                     </Card>
                   </Link>
@@ -102,23 +91,30 @@ export default function ServicesPage() {
               {services.filter(s => 
                 s.slug.includes("ani") || s.slug.includes("cildir") || s.slug.includes("sarikamis") || s.slug.includes("turistik")
               ).map((service) => {
-                const Icon = iconMap[service.icon] || MapPin
                 return (
                   <Link key={service.slug} href={`/hizmetlerimiz/${service.slug}`}>
-                    <Card className="h-full hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border-border/50 group">
-                      <CardContent className="p-6">
-                        <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary transition-colors">
-                          <Icon className="h-6 w-6 text-primary group-hover:text-primary-foreground transition-colors" />
+                    <Card className="h-full hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border-border/50 group overflow-hidden">
+                      <CardContent className="p-0">
+                        <div className="relative h-48 overflow-hidden">
+                          <Image
+                            src={service.image || "/images/kars-taksi-hizmeti.jpg"}
+                            alt={service.title}
+                            fill
+                            className="object-cover group-hover:scale-105 transition-transform duration-300"
+                          />
+                          <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                         </div>
-                        <h3 className="text-lg font-semibold text-foreground mb-2 group-hover:text-primary transition-colors">
-                          {service.title}
-                        </h3>
-                        <p className="text-sm text-muted-foreground mb-4">
-                          {service.shortDescription}
-                        </p>
-                        <span className="inline-flex items-center text-sm font-medium text-primary">
-                          Detaylı Bilgi <ChevronRight className="h-4 w-4 ml-1" />
-                        </span>
+                        <div className="p-6">
+                          <h3 className="text-lg font-semibold text-foreground mb-2 group-hover:text-primary transition-colors">
+                            {service.title}
+                          </h3>
+                          <p className="text-sm text-muted-foreground mb-4">
+                            {service.shortDescription}
+                          </p>
+                          <span className="inline-flex items-center text-sm font-medium text-primary">
+                            Detaylı Bilgi <ChevronRight className="h-4 w-4 ml-1" />
+                          </span>
+                        </div>
                       </CardContent>
                     </Card>
                   </Link>
@@ -139,23 +135,30 @@ export default function ServicesPage() {
               {services.filter(s => 
                 s.slug.includes("merkez") || s.slug.includes("sehir") || s.slug === "kars-taksi" || s.slug.includes("7-24")
               ).map((service) => {
-                const Icon = iconMap[service.icon] || MapPin
                 return (
                   <Link key={service.slug} href={`/hizmetlerimiz/${service.slug}`}>
-                    <Card className="h-full hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border-border/50 group">
-                      <CardContent className="p-6">
-                        <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary transition-colors">
-                          <Icon className="h-6 w-6 text-primary group-hover:text-primary-foreground transition-colors" />
+                    <Card className="h-full hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border-border/50 group overflow-hidden">
+                      <CardContent className="p-0">
+                        <div className="relative h-48 overflow-hidden">
+                          <Image
+                            src={service.image || "/images/kars-taksi-hizmeti.jpg"}
+                            alt={service.title}
+                            fill
+                            className="object-cover group-hover:scale-105 transition-transform duration-300"
+                          />
+                          <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                         </div>
-                        <h3 className="text-lg font-semibold text-foreground mb-2 group-hover:text-primary transition-colors">
-                          {service.title}
-                        </h3>
-                        <p className="text-sm text-muted-foreground mb-4">
-                          {service.shortDescription}
-                        </p>
-                        <span className="inline-flex items-center text-sm font-medium text-primary">
-                          Detaylı Bilgi <ChevronRight className="h-4 w-4 ml-1" />
-                        </span>
+                        <div className="p-6">
+                          <h3 className="text-lg font-semibold text-foreground mb-2 group-hover:text-primary transition-colors">
+                            {service.title}
+                          </h3>
+                          <p className="text-sm text-muted-foreground mb-4">
+                            {service.shortDescription}
+                          </p>
+                          <span className="inline-flex items-center text-sm font-medium text-primary">
+                            Detaylı Bilgi <ChevronRight className="h-4 w-4 ml-1" />
+                          </span>
+                        </div>
                       </CardContent>
                     </Card>
                   </Link>
@@ -176,23 +179,30 @@ export default function ServicesPage() {
               {services.filter(s => 
                 s.slug.includes("kurumsal") || s.slug.includes("ozel") || s.slug.includes("otel")
               ).map((service) => {
-                const Icon = iconMap[service.icon] || MapPin
                 return (
                   <Link key={service.slug} href={`/hizmetlerimiz/${service.slug}`}>
-                    <Card className="h-full hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border-border/50 group">
-                      <CardContent className="p-6">
-                        <div className="w-12 h-12 bg-primary/10 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary transition-colors">
-                          <Icon className="h-6 w-6 text-primary group-hover:text-primary-foreground transition-colors" />
+                    <Card className="h-full hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border-border/50 group overflow-hidden">
+                      <CardContent className="p-0">
+                        <div className="relative h-48 overflow-hidden">
+                          <Image
+                            src={service.image || "/images/kars-taksi-hizmeti.jpg"}
+                            alt={service.title}
+                            fill
+                            className="object-cover group-hover:scale-105 transition-transform duration-300"
+                          />
+                          <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                         </div>
-                        <h3 className="text-lg font-semibold text-foreground mb-2 group-hover:text-primary transition-colors">
-                          {service.title}
-                        </h3>
-                        <p className="text-sm text-muted-foreground mb-4">
-                          {service.shortDescription}
-                        </p>
-                        <span className="inline-flex items-center text-sm font-medium text-primary">
-                          Detaylı Bilgi <ChevronRight className="h-4 w-4 ml-1" />
-                        </span>
+                        <div className="p-6">
+                          <h3 className="text-lg font-semibold text-foreground mb-2 group-hover:text-primary transition-colors">
+                            {service.title}
+                          </h3>
+                          <p className="text-sm text-muted-foreground mb-4">
+                            {service.shortDescription}
+                          </p>
+                          <span className="inline-flex items-center text-sm font-medium text-primary">
+                            Detaylı Bilgi <ChevronRight className="h-4 w-4 ml-1" />
+                          </span>
+                        </div>
                       </CardContent>
                     </Card>
                   </Link>

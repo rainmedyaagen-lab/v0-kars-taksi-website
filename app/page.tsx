@@ -180,16 +180,19 @@ export default function HomePage() {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
             {services.slice(0, 8).map((service) => {
-              const IconComponent = iconMap[service.icon] || MapPin
               return (
                 <Link key={service.slug} href={`/hizmetlerimiz/${service.slug}`}>
                   <Card className="h-full hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border-border/60 group bg-card overflow-hidden">
                     <CardContent className="p-0">
-                      {/* Icon header area */}
-                      <div className="bg-gradient-to-br from-muted to-muted/50 p-6 flex items-center justify-center group-hover:from-primary/10 group-hover:to-accent/5 transition-colors">
-                        <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center shadow-sm group-hover:shadow-md group-hover:scale-105 transition-all">
-                          <IconComponent className="h-8 w-8 text-primary" />
-                        </div>
+                      {/* Image header area */}
+                      <div className="relative h-40 overflow-hidden">
+                        <Image
+                          src={service.image || "/images/kars-taksi-hizmeti.jpg"}
+                          alt={service.title}
+                          fill
+                          className="object-cover group-hover:scale-105 transition-transform duration-300"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
                       </div>
                       {/* Content area */}
                       <div className="p-5">
