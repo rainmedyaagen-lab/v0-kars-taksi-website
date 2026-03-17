@@ -111,7 +111,7 @@ export function Header() {
                 {siteConfig.phone}
               </a>
             </Button>
-            <Button asChild size="sm" className="h-8 px-4 text-[13px] font-semibold bg-white hover:bg-gray-100 text-[#25D366] shadow-sm border-0">
+            <Button asChild size="sm" className="h-8 px-4 text-[13px] font-semibold bg-[#25D366] hover:bg-[#1da851] text-white shadow-sm border-0">
               <a
                 href={`https://wa.me/${siteConfig.whatsapp}?text=Merhaba, taksi hizmeti almak istiyorum.`}
                 target="_blank"

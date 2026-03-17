@@ -363,7 +363,7 @@ export default function HomePage() {
                   {siteConfig.phone}
                 </a>
               </Button>
-              <Button asChild size="lg" variant="outline" className="h-13 px-8 text-base font-semibold border-secondary-foreground/20 text-secondary-foreground hover:bg-secondary-foreground/10">
+              <Button asChild size="lg" variant="outline" className="h-13 px-8 text-base font-semibold border-secondary-foreground/20 text-[#0e1218] hover:bg-secondary-foreground/10">
                 <Link href="/iletisim">
                   Mesaj Gönder
                 </Link>
