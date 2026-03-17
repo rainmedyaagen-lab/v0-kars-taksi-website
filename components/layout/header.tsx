@@ -159,7 +159,7 @@ export function Header() {
                   Hemen Ara
                 </a>
               </Button>
-              <Button asChild className="w-full h-11 text-[15px] font-semibold bg-white hover:bg-gray-100 text-[#25D366] border-0">
+              <Button asChild className="w-full h-11 text-[15px] font-semibold bg-[#25D366] hover:bg-[#1da851] text-white border-0">
                 <a
                   href={`https://wa.me/${siteConfig.whatsapp}?text=Merhaba, taksi hizmeti almak istiyorum.`}
                   target="_blank"

@@ -293,7 +293,7 @@ export default async function ServiceDetailPage({ params }: Props) {
                           {siteConfig.phone}
                         </a>
                       </Button>
-                      <Button asChild variant="outline" className="w-full h-11 font-semibold border-[#25D366]/30 text-[#25D366] hover:bg-[#25D366] hover:text-white">
+                      <Button asChild className="w-full h-11 font-semibold bg-[#25D366] hover:bg-[#1da851] text-white border-0">
                         <a
                           href={`https://wa.me/${siteConfig.whatsapp}?text=Merhaba, ${service.title} için fiyat bilgisi alabilir miyim?`}
                           target="_blank"

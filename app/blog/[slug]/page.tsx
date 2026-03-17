@@ -244,8 +244,7 @@ export default async function BlogDetailPage({ params }: Props) {
                     </Button>
                     <Button 
                       size="lg" 
-                      variant="outline"
-                      className="border-secondary-foreground/20 text-secondary-foreground hover:bg-secondary-foreground/10"
+                      className="bg-[#25D366] hover:bg-[#1da851] text-white border-0"
                       asChild
                     >
                       <a
