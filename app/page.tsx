@@ -16,9 +16,9 @@ const iconMap: Record<string, React.ElementType> = {
 // Destination data with images
 const destinations = [
   { title: "Kars Havalimanı", href: "/hizmetlerimiz/kars-havalimani-taksi", tag: "Transfer", image: "/images/destinations/kars-airport.jpg" },
-  { title: "Ani Harabeleri", href: "/hizmetlerimiz/ani-harabeleri-ulasim", tag: "Tur", image: "/images/destinations/ani-ruins.jpg" },
-  { title: "Çıldır Gölü", href: "/hizmetlerimiz/cildir-golu-ulasim", tag: "Tur", image: "/images/destinations/cildir-lake.jpg" },
-  { title: "Sarıkamış", href: "/hizmetlerimiz/sarikamis-kayak-merkezi-transfer", tag: "Kayak", image: "/images/destinations/sarikamis-ski.jpg" },
+  { title: "Ani Harabeleri", href: "/hizmetlerimiz/ani-harabeleri-ulasim", tag: "Taksi Hizmeti", image: "/images/destinations/ani-ruins.jpg" },
+  { title: "Çıldır Gölü", href: "/hizmetlerimiz/cildir-golu-ulasim", tag: "Taksi Hizmeti", image: "/images/destinations/cildir-lake.jpg" },
+  { title: "Sarıkamış", href: "/hizmetlerimiz/sarikamis-kayak-merkezi-transfer", tag: "Transfer", image: "/images/destinations/sarikamis-ski.jpg" },
   { title: "Kars Otogar", href: "/hizmetlerimiz/kars-otogar-taksi", tag: "Transfer", image: "/images/destinations/kars-otogar.jpg" },
   { title: "Şehir Merkezi", href: "/hizmetlerimiz/sehir-ici-taksi", tag: "Taksi", image: "/images/destinations/kars-city.jpg" },
 ]
@@ -38,7 +38,7 @@ export default function HomePage() {
               {/* Trust indicator badge */}
               <div className="inline-flex items-center gap-2 bg-primary/15 text-primary px-4 py-2 rounded-full text-sm font-semibold mb-6 backdrop-blur-sm border border-primary/20">
                 <span className="flex items-center justify-center w-2 h-2 bg-primary rounded-full animate-pulse" />
-                7/24 Aktif - Ortalama Varış 8 dk
+                7/24 Aktif
               </div>
               
               <h1 className="text-4xl lg:text-5xl xl:text-[3.5rem] font-bold text-secondary-foreground mb-5 leading-[1.1] tracking-tight text-balance">
@@ -46,22 +46,22 @@ export default function HomePage() {
               </h1>
               
               <p className="text-lg text-secondary-foreground/75 mb-8 leading-relaxed max-w-xl">
-                Havalimanı transferinden Ani Harabeleri{"'"}ne, Çıldır Gölü{"'"}nden Sarıkamış Kayak Merkezi{"'"}ne 
-                kadar Kars{"'"}ın her noktasına güvenle ulaştırıyoruz. <strong className="text-secondary-foreground">Tek aramayla kapınızdayız.</strong>
+                Kars{"'"}ın her noktasına güvenilir ve konforlu taksi hizmeti sağlıyoruz. 
+                Şehir içi ulaşım ve transfer ihtiyaçlarınız için günün her saatinde hizmetinizdeyiz. <strong className="text-secondary-foreground">Tek aramayla kapınızdayız.</strong>
               </p>
               
               {/* Primary CTA Group */}
               <div className="flex flex-col sm:flex-row gap-3 mb-8">
-                <Button asChild size="lg" className="h-14 px-8 text-base font-bold shadow-lg shadow-primary/30 hover:shadow-xl hover:shadow-primary/40 transition-all rounded-xl">
+                <Button asChild size="lg" className="h-14 px-8 text-base font-bold shadow-lg shadow-primary/30 hover:shadow-xl hover:shadow-primary/40 transition-all rounded-xl text-white">
                   <a href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}>
-                    <Phone className="h-5 w-5 mr-2.5" />
+                    <Phone className="h-5 w-5 mr-2.5 text-white" />
                     Hemen Ara: {siteConfig.phone}
                   </a>
                 </Button>
                 <Button 
                   asChild 
                   size="lg" 
-                  className="h-14 px-8 text-base font-bold bg-white hover:bg-gray-50 text-[#25D366] shadow-lg hover:shadow-xl transition-all rounded-xl border-0"
+                  className="h-14 px-8 text-base font-bold bg-[#25D366] hover:bg-[#1da851] text-white shadow-lg hover:shadow-xl transition-all rounded-xl border-0"
                 >
                   <a
                     href={`https://wa.me/${siteConfig.whatsapp}?text=Merhaba, taksi çağırmak istiyorum.`}
@@ -118,16 +118,6 @@ export default function HomePage() {
                   <div className="absolute inset-0 bg-gradient-to-t from-secondary/40 to-transparent" />
                 </div>
                 
-                {/* Floating badge */}
-                <div className="absolute -bottom-4 -left-4 bg-primary text-primary-foreground px-5 py-3 rounded-xl shadow-xl">
-                  <div className="flex items-center gap-2">
-                    <Clock className="h-5 w-5" />
-                    <div>
-                      <p className="text-xs opacity-80">Ortalama Varış</p>
-                      <p className="text-lg font-bold">8 Dakika</p>
-                    </div>
-                  </div>
-                </div>
               </div>
             </div>
           </div>
@@ -261,9 +251,9 @@ export default function HomePage() {
               
               {/* CTA */}
               <div className="mt-8 pt-8 border-t border-border">
-                <Button asChild size="lg" className="h-12">
+                <Button asChild size="lg" className="h-12 text-white">
                   <a href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}>
-                    <Phone className="h-5 w-5 mr-2" />
+                    <Phone className="h-5 w-5 mr-2 text-white" />
                     Hemen Arayın
                   </a>
                 </Button>
@@ -371,9 +361,9 @@ export default function HomePage() {
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-3">
-              <Button asChild size="lg" className="h-13 px-8 text-base font-bold">
+              <Button asChild size="lg" className="h-13 px-8 text-base font-bold text-white">
                 <a href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}>
-                  <Phone className="h-5 w-5 mr-2" />
+                  <Phone className="h-5 w-5 mr-2 text-white" />
                   {siteConfig.phone}
                 </a>
               </Button>

@@ -1,9 +1,9 @@
 export const siteConfig = {
   name: "Kars Taksi",
   description: "Kars'ın güvenilir taksi ve transfer hizmeti. Havalimanı transferi, Ani Harabeleri, Çıldır Gölü ve Sarıkamış ulaşımı.",
-  phone: "+90 545 795 21 83",
-  whatsapp: "905457952183",
-  email: "info@karstaksi.com.tr",
+  phone: "0 543 711 26 53",
+  whatsapp: "905437112653",
+  email: "info@karstaksi.tr",
   address: "Yusufpaşa Mahallesi, Faikbey Caddesi No:18, Merkez/Kars",
   workingHours: "7/24 Hizmetinizdeyiz",
   social: {
@@ -31,13 +31,13 @@ export const services = [
     shortDescription: "UNESCO Dünya Mirası Ani'ye konforlu transfer",
     description: "Tarihi Ani Harabeleri'ne gidiş-dönüş transfer hizmeti. Sürücülerimiz bölgeyi tanır, bekleme süresi dahildir.",
     icon: "building",
-    features: ["Bekleme Dahil", "Bilgilendirmeli Tur", "Fotoğraf Molaları", "Gidiş-Dönüş"],
+    features: ["Bekleme Dahil", "Bilgilendirmeli Gezi", "Fotoğraf Molaları", "Gidiş-Dönüş"],
   },
   {
     slug: "cildir-golu-ulasim",
     title: "Çıldır Gölü Ulaşım",
-    shortDescription: "Çıldır Gölü'ne transfer ve günübirlik tur",
-    description: "Türkiye'nin en büyük ikinci gölü Çıldır'a konforlu ulaşım. Kışın atlı kızak turu, yazın tekne gezisi için ideal transfer.",
+    shortDescription: "Çıldır Gölü'ne transfer ve taksi hizmeti",
+    description: "Türkiye'nin en büyük ikinci gölü Çıldır'a konforlu ulaşım. Kışın atlı kızak, yazın tekne gezisi için ideal transfer.",
     icon: "mountain",
     features: ["Kış Koşullarına Uygun", "Esnek Program", "Bekleme Dahil", "Yerel Bilgi"],
   },
@@ -124,10 +124,10 @@ export const services = [
   {
     slug: "turistik-gezi-ulasimi",
     title: "Turistik Gezi Ulaşımı",
-    shortDescription: "Kars'ın turistik noktalarına tur",
-    description: "Ani, Çıldır, Sarıkamış ve Kars'ın tüm turistik noktalarına günlük tur ve transfer hizmeti. Bölgeyi tanıyan sürücülerle keşfedin.",
+    shortDescription: "Kars'ın turistik noktalarına taksi hizmeti",
+    description: "Ani, Çıldır, Sarıkamış ve Kars'ın tüm turistik noktalarına günlük taksi ve transfer hizmeti. Bölgeyi tanıyan sürücülerle keşfedin.",
     icon: "building",
-    features: ["Tur Programları", "Yerel Rehberlik", "Fotoğraf Noktaları", "Esnek Planlama"],
+    features: ["Gezi Programları", "Yerel Rehberlik", "Fotoğraf Noktaları", "Esnek Planlama"],
   },
   {
     slug: "kurumsal-transfer-hizmeti",
@@ -137,14 +137,7 @@ export const services = [
     icon: "building",
     features: ["Kurumsal Fatura", "Özel Fiyat", "Rezervasyon Sistemi", "Aylık Anlaşma"],
   },
-  {
-    slug: "ozel-soforlu-ulasim",
-    title: "Özel Şoförlü Ulaşım",
-    shortDescription: "VIP özel şoför hizmeti",
-    description: "Özel günleriniz, iş toplantılarınız veya şehir turlarınız için profesyonel şoförlü araç kiralama hizmeti.",
-    icon: "building",
-    features: ["VIP Hizmet", "Profesyonel Şoför", "Lüks Araçlar", "Saatlik Kiralama"],
-  },
+
 ]
 
 export const blogPosts = [
@@ -223,7 +216,7 @@ export const blogPosts = [
 export const faqs = [
   {
     question: "Kars Taksi'yi nasıl arayabilirim?",
-    answer: "Bizi 7/24 telefonla arayabilir veya WhatsApp üzerinden mesaj gönderebilirsiniz. Telefon numaramız: +90 545 795 21 83. WhatsApp'tan yazarsanız genellikle 2 dakika içinde cevap alırsınız.",
+    answer: "Bizi 7/24 telefonla arayabilir veya WhatsApp üzerinden mesaj gönderebilirsiniz. Telefon numaramız: 0 543 711 26 53. WhatsApp'tan yazarsanız genellikle 2 dakika içinde cevap alırsınız.",
   },
   {
     question: "Havalimanı transferi için önceden rezervasyon gerekli mi?",
@@ -273,7 +266,7 @@ export const testimonials = [
   {
     name: "Fatma K.",
     location: "Ankara",
-    text: "Ani Harabeleri turu için transfer aldık. Sürücümüz bölgeyi çok iyi tanıyordu, bize en güzel fotoğraf noktalarını gösterdi. Bekleme süresi de yeterliydi.",
+    text: "Ani Harabeleri için taksi hizmeti aldık. Sürücümüz bölgeyi çok iyi tanıyordu, bize en güzel fotoğraf noktalarını gösterdi. Bekleme süresi de yeterliydi.",
     rating: 5,
   },
   {
